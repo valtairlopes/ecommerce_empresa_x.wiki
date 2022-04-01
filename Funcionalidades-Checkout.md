@@ -1,0 +1,1 @@
+Instruir a resolver problema de checkout
